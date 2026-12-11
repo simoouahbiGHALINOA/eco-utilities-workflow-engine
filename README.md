@@ -1,48 +1,57 @@
+<div align="center">
+
 # eco-utilities-workflow-engine
 
-A state-machine workflow engine with explicit transitions and immutable execution records.
+**ECO-SYS | Utilities Workflow Engine**
 
-## Domain
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-utilities-workflow-engine/blob/main/LICENSE)
+[![Technology: Node.js](https://img.shields.io/badge/Technology-Node.js-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-utilities-workflow-engine)
 
-This repository implements a concrete utility operations design around meters and utility-reading records.
+</div>
 
-## Architecture
+---
 
-- Domain-specific entity validation
-- Atomic JSON persistence with startup recovery
-- Immutable audit history
-- REST-style HTTP endpoints
-- Dependency-free runtime
-- Focused unit/integration tests
-- GitHub Actions CI
+## Overview
 
-## API
+**eco-utilities-workflow-engine** is the ECO-SYS project for workflow orchestration. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
 
-Start with:
+## Project layout
 
-```powershell
-npm ci
-npm start
-```
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
 
-- `GET /health`
-- `GET /meters`
-- `POST /meters`
+## Development
 
-Example:
-
-```powershell
-curl.exe -H "Content-Type: application/json" -d "{\"id\":\"demo-1\",\"status\":\"active\"}" http://127.0.0.1:4173/meters
-```
-
-## Tests
+The primary implementation technology is **Node.js**.
 
 ```powershell
 npm ci
+npm run build
 npm test
-npm run check
 ```
 
-## Scope
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-This is a complete standalone starter with real validation and persistence. It is not a hosted SaaS deployment, and external identity, scaling, and operator integrations are intentionally not included.
+## ECO-SYS integration
+
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
+
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-utilities-workflow-engine/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-utilities-workflow-engine) | [README](https://github.com/simoouahbiGHALINOA/eco-utilities-workflow-engine#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-utilities-workflow-engine/blob/main/LICENSE)
+
+</div>
