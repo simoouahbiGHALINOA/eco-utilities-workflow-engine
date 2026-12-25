@@ -1,5 +1,5 @@
 {
-  "name": "eco-utilities-workflow-engine",
+  "name": "@eco/utilities-workflow-engine",
   "version": "1.0.0",
   "private": true,
   "type": "module",
